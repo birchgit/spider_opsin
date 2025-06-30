@@ -1,0 +1,64 @@
+# === PIPELINE DATA (DO NOT TRACK)
+00_rawdata/
+01_assembled/
+02_tblastn/
+03_unique_hits/
+04_reciprocal_blast/
+05_deduplication/
+06_msa/
+07_phylogeny/
+08_qc_assembly/
+09_visualization/
+
+# === RAW DATA
+fastq/
+fasta/
+jpeg/
+manual_curation/
+metadata/
+archive_legacy_data/
+tests/
+docs/
+notebooks/
+reports/
+
+# === INTERMEDIATE AND LOG FILES
+*.log
+*.txt
+*.xml
+*.csv
+*.fasta
+*.fastq
+
+# === Jupyter/IPython & Python
+*.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+notebooks/*/.ipynb_checkpoints/
+
+
+# === OS & Editor Files
+.DS_Store
+.env
+.vscode/
+.idea/
+
+# Split outputs
+xx_Split_fasta/
+xx_Split_fasta_chunks/
+
+
+
+# Ignore development and legacy folders
+scripts/
+notebooks/
+
+# Ignore project metadata files
+Directory_structure
+Trinity-instructions
+READ.md
+
+# Python cache
+__pycache__/
+*.pyc
