@@ -1,0 +1,137 @@
+family,sra_run_count,bioproject_count,assignment_methods,represented_in_sra_metadata
+Actinopodidae,1,1,WSC genus-to-family match,True
+Agelenidae,67,8,SRA family-level organism label; WSC genus-to-family match,True
+Amaurobiidae,6,3,SRA family-level organism label; WSC genus-to-family match,True
+Anapidae,9,3,SRA family-level organism label; WSC genus-to-family match,True
+Antrodiaetidae,8,3,WSC genus-to-family match,True
+Anyphaenidae,3,2,WSC genus-to-family match,True
+Araneidae,729,46,SRA family-level organism label; WSC genus-to-family match,True
+Archaeidae,1,1,WSC genus-to-family match,True
+Archoleptonetidae,1,1,WSC genus-to-family match,True
+Arkyidae,3,2,WSC genus-to-family match,True
+Atracidae,2,2,WSC genus-to-family match,True
+Atypidae,9,5,WSC genus-to-family match,True
+Austrochilidae,1,1,WSC genus-to-family match,True
+Barychelidae,2,2,WSC genus-to-family match,True
+Bemmeridae,1,1,WSC genus-to-family match,True
+Caponiidae,2,2,SRA family-level organism label; WSC genus-to-family match,True
+Cheiracanthiidae,14,1,WSC genus-to-family match,True
+Cicurinidae,4,3,WSC genus-to-family match,True
+Clubionidae,34,3,SRA family-level organism label; WSC genus-to-family match,True
+Corinnidae,4,2,SRA family-level organism label; WSC genus-to-family match,True
+Ctenidae,55,8,SRA family-level organism label; WSC genus-to-family match,True
+Cyatholipidae,5,2,WSC genus-to-family match,True
+Cybaeidae,6,3,WSC genus-to-family match,True
+Cycloctenidae,1,1,WSC genus-to-family match,True
+Deinopidae,5,3,WSC genus-to-family match,True
+Desidae,22,6,WSC genus-to-family match,True
+Dictynidae,17,4,WSC genus-to-family match,True
+Diguetidae,1,1,WSC genus-to-family match,True
+Dipluridae,1,1,WSC genus-to-family match,True
+Dolomedidae,33,3,WSC genus-to-family match,True
+Drymusidae,1,1,WSC genus-to-family match,True
+Dysderidae,39,6,WSC genus-to-family match,True
+Eresidae,366,10,WSC genus-to-family match,True
+Euctenizidae,11,3,WSC genus-to-family match,True
+Filistatidae,6,4,SRA family-level organism label; WSC genus-to-family match,True
+Gallieniellidae,1,1,WSC genus-to-family match,True
+Gnaphosidae,26,3,SRA family-level organism label; WSC genus-to-family match,True
+Gradungulidae,6,2,WSC genus-to-family match,True
+Hahniidae,9,1,SRA family-level organism label; WSC genus-to-family match,True
+Halonoproctidae,8,2,WSC genus-to-family match,True
+Hersiliidae,7,4,SRA family-level organism label; WSC genus-to-family match,True
+Hexathelidae,1,1,SRA family-level organism label,True
+Homalonychidae,1,1,WSC genus-to-family match,True
+Huttoniidae,1,1,WSC genus-to-family match,True
+Hypochilidae,4,4,WSC genus-to-family match,True
+Idiopidae,1,1,WSC genus-to-family match,True
+Lamponidae,3,3,WSC genus-to-family match,True
+Leptonetidae,57,7,SRA family-level organism label; WSC genus-to-family match,True
+Linyphiidae,230,13,SRA family-level organism label; WSC genus-to-family match,True
+Liocranidae,4,2,SRA family-level organism label; WSC genus-to-family match,True
+Liphistiidae,31,9,WSC genus-to-family match,True
+Lycosidae,354,36,SRA family-level organism label; WSC genus-to-family match,True
+Macrothelidae,15,6,WSC genus-to-family match,True
+Malkaridae,4,1,SRA family-level organism label; WSC genus-to-family match,True
+Mecysmaucheniidae,1,1,WSC genus-to-family match,True
+Megadictynidae,1,1,WSC genus-to-family match,True
+Megahexuridae,1,1,WSC genus-to-family match,True
+Microhexuridae,2,2,WSC genus-to-family match,True
+Mimetidae,13,4,WSC genus-to-family match,True
+Miturgidae,5,3,WSC genus-to-family match,True
+Mysmenidae,10,4,SRA family-level organism label; WSC genus-to-family match,True
+Nemesiidae,2,2,WSC genus-to-family match,True
+Nesticidae,5,4,WSC genus-to-family match,True
+Nicodamidae,3,2,SRA family-level organism label; WSC genus-to-family match,True
+Ochyroceratidae,3,3,WSC genus-to-family match,True
+Oecobiidae,7,3,WSC genus-to-family match,True
+Oonopidae,11,4,WSC genus-to-family match,True
+Orsolobidae,3,2,SRA family-level organism label; WSC genus-to-family match,True
+Oxyopidae,16,3,WSC genus-to-family match,True
+Palpimanidae,2,1,WSC genus-to-family match,True
+Paratropididae,1,1,WSC genus-to-family match,True
+Periegopidae,1,1,WSC genus-to-family match,True
+Philodromidae,25,2,WSC genus-to-family match,True
+Pholcidae,42,7,SRA family-level organism label; WSC genus-to-family match,True
+Phrurolithidae,14,2,WSC genus-to-family match,True
+Physoglenidae,4,1,SRA family-level organism label; WSC genus-to-family match,True
+Pimoidae,3,3,WSC genus-to-family match,True
+Pisauridae,20,4,SRA family-level organism label; WSC genus-to-family match,True
+Plectreuridae,1,1,WSC genus-to-family match,True
+Porrhothelidae,1,1,WSC genus-to-family match,True
+Psechridae,6,3,WSC genus-to-family match,True
+Psilodercidae,7,2,WSC genus-to-family match,True
+Pycnothelidae,2,2,WSC genus-to-family match,True
+Salticidae,238,17,SRA family-level organism label; WSC genus-to-family match,True
+Scytodidae,10,5,WSC genus-to-family match,True
+Segestriidae,10,5,WSC genus-to-family match,True
+Selenopidae,3,2,SRA family-level organism label; WSC genus-to-family match,True
+Senoculidae,1,1,WSC genus-to-family match,True
+Sicariidae,10,5,WSC genus-to-family match,True
+Sparassidae,104,8,SRA family-level organism label; WSC genus-to-family match,True
+Stenochilidae,1,1,WSC genus-to-family match,True
+Stiphidiidae,2,2,WSC genus-to-family match,True
+Symphytognathidae,5,2,WSC genus-to-family match,True
+Synaphridae,1,1,WSC genus-to-family match,True
+Synotaxidae,2,2,WSC genus-to-family match,True
+Telemidae,3,3,WSC genus-to-family match,True
+Tetrablemmidae,2,2,WSC genus-to-family match,True
+Tetragnathidae,161,13,SRA family-level organism label; WSC genus-to-family match,True
+Theraphosidae,116,18,WSC genus-to-family match,True
+Theridiidae,717,38,SRA family-level organism label; WSC genus-to-family match,True
+Theridiosomatidae,10,3,WSC genus-to-family match,True
+Thomisidae,98,8,SRA family-level organism label; WSC genus-to-family match,True
+Titanoecidae,4,1,WSC genus-to-family match,True
+Trachelidae,4,2,WSC genus-to-family match,True
+Trachycosmidae,2,2,WSC genus-to-family match,True
+Trechaleidae,18,4,WSC genus-to-family match,True
+Trochanteriidae,1,1,WSC genus-to-family match,True
+Trogloraptoridae,1,1,WSC genus-to-family match,True
+Udubidae,1,1,SRA family-level organism label,True
+Uloboridae,90,10,WSC genus-to-family match,True
+Viridasiidae,1,1,WSC genus-to-family match,True
+Xenoctenidae,1,1,WSC genus-to-family match,True
+Zodariidae,12,3,SRA family-level organism label; WSC genus-to-family match,True
+Zoropsidae,5,3,WSC genus-to-family match,True
+Anamidae,0,0,not represented,False
+Ancylometidae,0,0,not represented,False
+Cithaeronidae,0,0,not represented,False
+Ctenizidae,0,0,not represented,False
+Cyrtaucheniidae,0,0,not represented,False
+Entypesidae,0,0,not represented,False
+Euagridae,0,0,not represented,False
+Fonteferreidae,0,0,not represented,False
+Hexurellidae,0,0,not represented,False
+Ischnothelidae,0,0,not represented,False
+Macrobunidae,0,0,not represented,False
+Mecicobothriidae,0,0,not represented,False
+Microstigmatidae,0,0,not represented,False
+Migidae,0,0,not represented,False
+Myrmecicultoridae,0,0,not represented,False
+Pacullidae,0,0,not represented,False
+Penestomidae,0,0,not represented,False
+Phyxelididae,0,0,not represented,False
+Prodidomidae,0,0,not represented,False
+Rhytidicolidae,0,0,not represented,False
+Stasimopidae,0,0,not represented,False
+Toxopidae,0,0,not represented,False

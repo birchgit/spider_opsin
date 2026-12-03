@@ -1,0 +1,12 @@
+run,Assembly,Trinity_genes,Trinity_isoforms,GC,N50,Total_assembled_bases,Araneae_Complete,Araneae_Single,Arthropod_Complete,Araneae_Duplicated,Araneae_Fragmented,Araneae_Missing,Arthropod_Single,Arthropod_Duplicated,Arthropod_Fragmented,Arthropod_Missing,raw_reads,order,color_code,MTG_label,Major_Tax_Group,family,genus,species,tissue_norm
+SRR1514895,"Iwasaki-Yokozawa et al., 2022",42543,47950,35.62,1333,37726809,54.6,47.1,68.7,7.5,6.2,39.2,61.4,7.3,10.5,20.8,24062066,Araneae,#E34A33,RTA,RTA clade,Agelenidae,Agelenopsis,emertoni,whole_body
+SRR1514876,"Iwasaki-Yokozawa et al., 2022",39896,45907,37.49,1735,43933458,59.3,48.4,82.5,10.8,6.4,34.3,70.6,11.9,9.5,8.0,29958173,Araneae,#501f9e,Myg+Liph,Mygalomorphae + Liphistiidae,Antrodiaetidae,Aliatypus,coylei,whole_body
+SRR1514882,"Iwasaki-Yokozawa et al., 2022",47818,58029,35.92,2218,66077137,81.1,64.1,90.0,17.0,5.3,13.6,74.5,15.5,6.7,3.4,56963267,Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),Araneidae,Micrathena,gracilis,whole_body
+SRR1514879,"Iwasaki-Yokozawa et al., 2022",42136,48161,35.35,1391,39755577,57.9,49.1,70.9,8.8,6.9,35.2,60.9,10.0,11.8,17.3,39222056,Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),Deinopidae,Deinopis,longipes,whole_body
+SRR1514874,"Iwasaki-Yokozawa et al., 2022",25244,30320,40.69,1513,25801162,34.6,29.4,50.3,5.2,3.6,61.8,45.3,5.0,12.8,37.0,30904990,Araneae,#501f9e,Myg+Liph,Mygalomorphae + Liphistiidae,Euctenizidae,Aptostichus,stephencolberti,whole_body
+SRR1656783,"Iwasaki-Yokozawa et al., 2022",54811,71061,33.87,1318,56148868,73.1,56.3,89.0,16.8,6.0,20.9,70.5,18.5,6.1,4.9,68825167,Araneae,#E34A33,RTA,RTA clade,Salticidae,Habronattus,ustulatus,whole_body
+SRR1145740,"Iwasaki-Yokozawa et al., 2022",60840,79724,37.08,1790,73177843,66.9,41.3,76.6,25.7,9.6,23.5,50.7,25.9,13.0,10.4,24650987,Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),Tetragnathidae,Leucauge,venusta,other
+SRR1514871,"Iwasaki-Yokozawa et al., 2022",33852,39394,38.95,1215,29118090,34.1,29.9,54.3,4.2,4.2,61.8,48.4,5.9,10.8,34.9,36326210,Araneae,#501f9e,Myg+Liph,Mygalomorphae + Liphistiidae,Theraphosidae,Aphonopelma,iviei,whole_body
+SRR3144080,"Iwasaki-Yokozawa et al., 2022",27811,33973,42.3,559,16458496,16.0,11.8,17.6,4.3,6.9,77.1,14.8,2.8,17.7,64.7,25351927,Araneae,#E34A33,RTA,RTA clade,Thomisidae,Misumenoides,formosipes,cephalothorax
+,,,,,,,,,,,,,,,,,,,,,,,,,
+SRR17250291,This Study,86524,114475,31.89,2226,124365093,88.9,49.1,39.8,3.6,7.5,97.8,56.1,41.7,1.7,0.5,44005948,Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),Theridiidae,Latrodectus,hesperus,cephalothorax

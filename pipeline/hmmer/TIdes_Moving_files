@@ -1,0 +1,110 @@
+n#### ====== TIDES MOVING FILES ======== ### 
+
+BASE="/path/to/spider_opsin"
+TIDES_ROOT="$BASE/11_orf"
+TARGET="$BASE/11_TIdes_translated"
+
+mkdir -p "$TARGET"/{AA,NT,maps,singlebest,cdhit}
+# AA peptides
+find "$TIDES_ROOT" -type f \( -name "*.TIdeS.AA.fasta" -o -name "*.TIdes.AA.fasta" \) -print0 \
+| while IFS= read -r -d '' f; do
+  base="$(basename "$f")"
+  run="${base%%.TIdeS.AA.fasta}"; [ "$run" = "$base" ] && run="${base%%.TIdes.AA.fasta}"
+  mv -vn "$f" "$TARGET/AA/${run}.AA.faa"
+done
+
+# NT (TIdeS nucleotide)
+find "$TIDES_ROOT" -type f \( -name "*.TIdeS.fasta" -o -name "*.TIdes.fasta" \) -print0 \
+| while IFS= read -r -d '' f; do
+  base="$(basename "$f")"
+  run="${base%%.TIdeS.fasta}"; [ "$run" = "$base" ] && run="${base%%.TIdes.fasta}"
+  mv -vn "$f" "$TARGET/NT/${run}.NT.fasta"
+done
+
+# NameConversion maps
+find "$TIDES_ROOT" -type f -name "*NameConversion*.tsv" -print0 \
+| while IFS= read -r -d '' f; do
+  mv -vn "$f" "$TARGET/maps/$(basename "$f")"
+done
+
+# SingleBest classification
+find "$TIDES_ROOT" -type f -name "*SingleBest.tsv" -print0 \
+| while IFS= read -r -d '' f; do
+  mv -vn "$f" "$TARGET/singlebest/$(basename "$f")"
+done
+
+# Dry run: see what will be moved
+find "$TIDES_ROOT" -type d -path "*/Filter_Steps/Clustering" -print
+
+# Move each .fas.cls 
+find "$TIDES_ROOT" -type f -name "*Cluster.fas.clstr" -print0 \
+| while IFS= read -r -d '' f; do
+  mv -vn "$f" "$TARGET/cdhit/$(basename "$f")"
+done
+
+# Optional: clean now-empty Filter_Steps dirs
+find "$TIDES_ROOT" -type d -name "Filter_Steps" -empty -delete
+
+mkdir -p "$TARGET"/classification
+# classification peptides
+find "$TIDES_ROOT" -type f -name "*Classification.tsv" -print0 \
+| while IFS= read -r -d '' f; do
+  base="$(basename "$f")"
+  run="${base%%.TIdeS.AA.fasta}"; [ "$run" = "$base" ] && run="${base%%.TIdes.AA.fasta}"
+  mv -vn "$f" "$TARGET/AA/${run}.AA.faa"
+done
+
+
+
+
+
+2) Delete duplicates & intermediates inside 11_orf
+
+# per-run TIdeS models (you already have the canonical one in /tool/)
+find "$TIDES_ROOT" -type f -name "*.TIdeS.pkl" -exec rm -f {} +
+
+# the copied original assemblies inside TIdeS runs
+find "$TIDES_ROOT" -type d -name "Original" -exec rm -rf {} +
+
+# remaining heavy intermediates you don’t want
+find "$TIDES_ROOT" -type f \( -name "*.pORFs.fas" -o -name "*.rRNA_Seqs.fas" -o -name "*.Filt_rRNA.fas" -o -name "*.95pid.Cluster.fas" -o -name "*.95pid.RepSeqs.fas" \) -exec rm -f {} +
+
+# remove any now-empty TIdeS run dirs; then nuke the rest of each *_TIdeS (we already moved what we need)
+find "$TIDES_ROOT" -type d -name "*_TIdeS" -empty -delete
+find "$TIDES_ROOT" -type d -name "*_TIdeS" -prune -exec rm -rf {} +
+
+
+
+3) Quick check
+du -sh "$TARGET" "$TIDES_ROOT"
+
+
+
+#### SANITY CHECK 
+# sanity peek
+echo "TIDES_ROOT=$TIDES_ROOT"
+ls -1 "$TIDES_ROOT" | head -n 10
+du -sh "$TIDES_ROOT"
+
+
+
+
+2) “Computational athletics” — safe, fast Terminal moves
+
+See what’s big:
+
+du -sh 11_orf/* | sort -h        # per-run size
+du -sh * | sort -h               # top-level
+
+
+Dry-run deletion preview (very important):
+# Preview what WOULD be deleted (no deletion yet)
+find 11_orf -mindepth 1 -maxdepth 1 -type d ! -name "batch_1" ! -name "batch_2" -print
+
+
+Delete all subfolders except a few (after you check the dry-run output):
+
+
+# Keep only these two; delete siblings at depth 1
+find 11_orf -mindepth 1 -maxdepth 1 -type d ! -name "batch_1" ! -name "batch_2" -exec rm -rf {} +
+

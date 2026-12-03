@@ -1,0 +1,10 @@
+Order,color_code,MTG_label,Major_Tax_Group,family,tissue_norm,run,genus,species,depth,post_tBLASTn,recpr_BLAST_e-10,top_hit_recpr_BLAST_e-10,CD-HIT-EST c0.95,600bp_Length_filter
+Araneae,#E34A33,RTA,RTA clade,Agelenidae,whole_body,SRR1514895,Agelenopsis,emertoni,24.1,27,7,6,5,3
+Araneae,#501f9e,Myg+Liph,Mygalomorphae + Liphistiidae,Antrodiaetidae,whole_body,SRR1514876,Aliatypus,coylei,30.0,35,10,6,5,2
+Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),Araneidae,whole_body,SRR1514882,Micrathena,gracilis,57.0,36,7,4,4,4
+Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),Deinopidae,whole_body,SRR1514879,Deinopis,longipes,39.2,115,100,100,71,11
+Araneae,#501f9e,Myg+Liph,Mygalomorphae + Liphistiidae,Euctenizidae,whole_body,SRR1514874,Aptostichus,stephencolberti,30.9,29,8,7,5,5
+Araneae,#E34A33,RTA,RTA clade,Salticidae,whole_body,SRR1656783,Habronattus,ustulatus,68.8,34,12,10,8,6
+Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),Tetragnathidae,other,SRR1145740,Leucauge,venusta,24.7,57,22,20,11,4
+Araneae,#501f9e,Myg+Liph,Mygalomorphae + Liphistiidae,Theraphosidae,whole_body,SRR1514871,Aphonopelma,iviei,36.3,10,5,4,4,3
+Araneae,#E34A33,RTA,RTA clade,Thomisidae,cephalothorax,SRR3144080,Misumenoides,formosipes,25.4,20,8,7,6,2

@@ -1,0 +1,77 @@
+#!/bin/bash
+#https://github.com/xxmalcala/TIdeS/blob/main/util/prep_tides_db.sh
+
+mkdir 'TideS_Prot_DB'
+
+
+# 11,672 Protein coding genes 
+curl ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/405/GCF_000149405.2_ASM14940v2/GCF_000149405.2_ASM14940v2_protein.faa.gz --output thalassiosira.aa.fas.gz
+
+# 27,562 Protein coding genes 
+curl ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_protein.faa.gz  --output arabidopsis.aa.fas.gz
+
+# 8,316 Protein coding genes 
+curl ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/725/GCF_000002725.2_ASM272v2/GCF_000002725.2_ASM272v2_protein.faa.gz --output leishmania.aa.fas.gz
+
+
+# 12,135 Protein coding genes 
+curl ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/815/GCF_000203815.1_DFas_2.0/GCF_000203815.1_DFas_2.0_protein.faa.gz --output cavenderia.aa.fas.gz
+
+# 17,280 Protein coding genes 
+curl ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/271/745/GCF_000271745.1_FO_FOSC_3_a_V1/GCF_000271745.1_FO_FOSC_3_a_V1_protein.faa.gz --output fusarium.aa.fas.gz
+
+
+# 21,385 Protein coding genes 
+curl ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/113/875/GCF_022113875.1_Hydra_105_v3/GCF_022113875.1_Hydra_105_v3_protein.faa.gz --output hydra.aa.fas.gz
+
+## == total : 98350 == ##
+
+
+
+# 2) Download chosen proteomes (one .faa.gz per species)
+# (fill with your actual species list)
+# curl -L <URL_to_protein.faa.gz> -o <shortname>.aa.fasta.gz
+
+
+#Chelicerates / Arachnids, Parasteatoda tepidariorum (house spider), 	18,394
+curl https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/043/381/705/GCF_043381705.1_CAS_Ptep_4.0/GCF_043381705.1_CAS_Ptep_4.0_protein.faa.gz --output parasteatoda_tep.aa.fas.gz
+
+
+#Chelicerates / Arachnids, Stegodyphus , 	20,729 Protein coding genes 
+curl https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/614/865/GCF_010614865.2_ASM1061486v2/GCF_010614865.2_ASM1061486v2_protein.faa.gz  --output steg_dum.aa.fas.gz
+
+#Chelicerates / Arachnids, Ixodes scapularis , 26,659
+curl ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/920/785/GCF_016920785.2_ASM1692078v2/GCF_016920785.2_ASM1692078v2_protein.faa.gz --output ixodes_scapu.aa.fas.gz
+
+
+#Arthropod outgroups,   Drosophila melanogaster , (insect model)	13,962
+curl ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_protein.faa.gz --output D_melanogaster.aa.fas.gz
+
+
+#Arthropod outgroups, Daphnia pulex (crustacean),  	15,295
+curl ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/134/715/GCF_021134715.1_ASM2113471v1/GCF_021134715.1_ASM2113471v1_protein.faa.gz --output crustacean_D_Pulex.aa.fas.gz
+
+
+# Xiphosura,  Limulus polyphemus, 	22,873 
+curl https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/517/525/GCF_000517525.1_Limulus_polyphemus-2.1.2/GCF_000517525.1_Limulus_polyphemus-2.1.2_protein.faa.gz --output HSC_lim_poly.aa.fas.gz
+
+
+
+cat TideS_Prot_DB/*fas.gz > TideS_Prot_DB/tides.aa_db.fas.gz
+
+rm TideS_Prot_DB/*aa.fas.gz
+
+gunzip TideS_Prot_DB/tides.aa_db.fas.gz
+
+cd-hit -c 0.8 -i TideS_Prot_DB/tides.aa_db.fas -o TideS_Prot_DB/tides_db.fas
+
+rm TideS_Prot_DB/*aa_db.fas
+
+diamond makedb --in TideS_Prot_DB/tides_db.fas -d tides_aa_db.dmnd
+
+rm -rf TideS_Prot_DB
+
+
+
+
+

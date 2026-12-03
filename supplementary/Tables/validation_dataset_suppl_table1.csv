@@ -1,0 +1,10 @@
+final_opsin,s3,tissue_norm,bioproject,order,color_code,MTG_label,Major_Tax_Group,run,family,genus,species,depth,raw_reads,sex,developmental_stage,tissue_info,reference,DOI,pubmed_id
+TRUE,,whole_body,PRJNA254752,Araneae,#E34A33,RTA,RTA clade,SRR1514895,Agelenidae,Agelenopsis,emertoni,24.1,24062066,female,unknown,whole body,Bond et al. 2014,10.1016/j.cub.2014.06.034,25042592.0
+TRUE,,whole_body,PRJNA254752,Araneae,#501f9e,Myg+Liph,Mygalomorphae + Liphistiidae,SRR1514876,Antrodiaetidae,Aliatypus,coylei,30.0,29958173,female,unknown,whole body,Bond et al. 2014,10.1016/j.cub.2014.06.034,25042592.0
+TRUE,,whole_body,PRJNA254752,Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),SRR1514882,Araneidae,Micrathena,gracilis,57.0,56963267,female,unknown,whole body,Bond et al. 2014,10.1016/j.cub.2014.06.034,25042592.0
+TRUE,,whole_body,PRJNA254752,Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),SRR1514879,Deinopidae,Deinopis,longipes,39.2,39222056,female,unknown,whole body,Bond et al. 2014,10.1016/j.cub.2014.06.034,25042592.0
+TRUE,,whole_body,PRJNA254752,Araneae,#501f9e,Myg+Liph,Mygalomorphae + Liphistiidae,SRR1514874,Euctenizidae,Aptostichus,stephencolberti,30.9,30904990,female,unknown,whole body,Bond et al. 2014,10.1016/j.cub.2014.06.034,25042592.0
+TRUE,,whole_body,PRJNA267594,Araneae,#E34A33,RTA,RTA clade,SRR1656783,Salticidae,Habronattus,ustulatus,68.8,68825167,not determined,unknown,whole body,"San Diego State University, 2014",,
+True/s3_removed,TRUE,other,PRJNA236497,Araneae,#b36720,Entel-nonRTA,Entelegynae (excl. RTA),SRR1145740,Tetragnathidae,Leucauge,venusta,24.7,24650987,unknown,Adult,unknown,"Garrison et al., 2016",10.7717/peerj.1719,26925338.0
+TRUE,,whole_body,PRJNA254752,Araneae,#501f9e,Myg+Liph,Mygalomorphae + Liphistiidae,SRR1514871,Theraphosidae,Aphonopelma,iviei,36.3,36326210,male,unknown,whole body,Bond et al. 2014,10.1016/j.cub.2014.06.034,25042592.0
+TRUE,,cephalothorax,PRJNA306047,Araneae,#E34A33,RTA,RTA clade,SRR3144080,Thomisidae,Misumenoides,formosipes,25.4,25351927,unknown,unknown,"leg\, prosoma","Garrison et al., 2016",10.7717/peerj.1719,26925338.0

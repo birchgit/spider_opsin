@@ -1,0 +1,16 @@
+project_root: "/path/to/spider_opsin"
+
+input:
+  transcriptomes: "/path/to/transcriptome_fastas"
+  metadata: "/path/to/metadata.csv"
+  blast_queries: "/path/to/blast_query_sequences.faa"
+  profile_hmms: "/path/to/profile_hmms"
+  translated_proteomes: "/path/to/tides_outputs"
+
+output:
+  blast_results: "/path/to/output/blast"
+  hmmer_results: "/path/to/output/hmmer"
+  reconciled_candidates: "/path/to/output/reconciled_candidates"
+  phylogeny_inputs: "/path/to/output/phylogeny_inputs"
+  figures: "/path/to/output/figures"
+  tables: "/path/to/output/tables"

@@ -1,0 +1,23 @@
+blast:
+  tblastn_evalue: 1e-5
+  reciprocal_blast_evalue: 1e-10
+
+cdhit:
+  identity_threshold: 0.95
+  minimum_sequence_length_bp: 600
+
+hmmer:
+  domain_ievalue: 1e-5
+  high_confidence_bitscore: 200
+  ambiguous_delta_bitscore: 12
+
+tides:
+  minimum_orf_length_bp: 600
+  maximum_orf_length_bp: 10000
+  cd_hit_identity_percent: 95
+
+phylogeny:
+  alignment_tool: "MAFFT"
+  trimming_tool: "ClipKit"
+  tree_tool: "IQ-TREE"
+  substitution_model: "Q.insect+I+R6"

@@ -1,0 +1,136 @@
+/*
+===============================================
+Spider Opsin Pipeline – Flowchart (Graphviz DOT)
+===============================================
+
+
+
+Purpose:
+--------
+This DOT file generates a publication-ready flowchart illustrating
+the computational pipeline used for opsin identification and
+phylogenetic analysis in spiders.
+
+The figure represents conceptual data flow and analytical steps,
+not executable workflow logic (i.e. not a Snakemake / Nextflow DAG).
+
+-----------------------------------------------
+Software Requirements:
+-----------------------------------------------
+Graphviz (dot)
+
+Recommended installation via Conda:
+    conda install -c conda-forge graphviz
+
+Verify installation:
+    dot -V
+
+-----------------------------------------------
+Rendering Commands:
+-----------------------------------------------
+From the directory containing this file:
+
+    dot -Tsvg opsin_pipeline.dot -o opsin_pipeline.svg
+    dot -Tpdf opsin_pipeline.dot -o opsin_pipeline.pdf
+
+SVG is recommended for editing (Inkscape / Illustrator).
+PDF is recommended for thesis or manuscript submission.
+
+-----------------------------------------------
+Pipeline Semantics:
+-----------------------------------------------
+- QC steps (BUSCO, TrinityStats) are analytical only and do not
+  modify or filter data flowing downstream.
+- BLAST-based and HMMER-based homology searches are executed in
+  parallel and apply method-specific filtering.
+- Candidate reconciliation integrates BLAST and HMMER results
+  without additional clustering.
+- Final isoform and transcriptome pruning is topology-guided
+  based on an initial phylogenetic tree (p0 → p1), not CD-HIT-based.
+
+-----------------------------------------------
+Context:
+-----------------------------------------------
+This figure accompanies the Methods section of a Biophysics
+Master’s study project and is intended for inclusion in a
+GitHub repository, thesis document, and/or supplementary materials.
+
+Author: Birce Kardas
+===============================================
+*/
+
+
+digraph opsin_pipeline {
+
+  rankdir=TB;
+  graph [fontsize=10, fontname="Helvetica"];
+  node  [shape=box, style="rounded", fontname="Helvetica", fontsize=10];
+  edge  [fontname="Helvetica", fontsize=9];
+
+  /* Input */
+  A [label="Public RNA-seq data\n(NCBI SRA)"];
+
+  /* Assembly */
+  B [label="De novo transcriptome assembly\n(Trinity)"];
+
+  /* QC side analyses */
+  QC1 [label="BUSCO completeness\n(araneae_odb12 )"];
+  QC2 [label="BUSCO completeness\n(arthropoda_odb12 )"];
+  QC3 [label="Assembly statistics\n(TrinityStats.pl)"]; 
+
+
+
+  /* BLAST workflow */
+  BL1 [label="tBLASTn screening\n(opsin protein queries)"];
+  BL2 [label="Reciprocal BLASTn validation\n(NCBI nt)"];
+  BL3 [label="Filtering\n(CD-HIT-EST, length ≥600 bp)"];
+  BL4 [label="BLAST-supported\nopsin candidates"];
+
+  /* HMMER workflow */
+  HM1 [label="ORF translation \n(TIdeS)"];
+  HM2 [label="pHMM screening\n(pyHMMER)"];
+  HM3 [label="Filtering\n(bitscore thresholding)"];
+  HM4 [label="HMM-supported\nopsin candidates"];
+
+  /* Reconciliation and downstream */
+  R  [label="Candidate reconciliation"];
+  P  [label="Topology-guided isoform pruning\n (p0 → p1)"];
+  M  [label="Multiple sequence alignment\n(MAFFT)"];
+  T  [label="Phylogenetic inference\n(IQ-TREE)"];
+
+  /* Outputs */
+  O1 [label="Curated opsin sequence dataset"];
+
+  /* Main flow */
+  A -> B;
+
+  /* QC branches (analysis only; do not affect main pipeline layout) */
+  edge [constraint=false];
+  B -> QC1;
+  B -> QC2;
+  B -> QC3;
+  edge [constraint=true];
+
+  /* Parallel homology searches */
+  B -> BL1 -> BL2 -> BL3 -> BL4;
+  B -> HM1 -> HM2 -> HM3 -> HM4;
+
+  /* Reconnection */
+  BL4 -> R;
+  HM4 -> R;
+
+  /* Downstream */
+  R -> P -> M -> T;
+
+  /* Outputs */
+  T -> O1;
+
+  /* Layout hints */
+  {rank=same; QC1; QC2; QC3;}
+  {rank=same; BL1; HM1;}
+
+  /* Layout hints (keep the main homology spine visually centered) */
+  {rank=same; QC1; B; QC2; QC3;}
+  QC1 -> B -> QC2 -> QC3 [style=invis];
+
+}
